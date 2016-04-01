@@ -1,8 +1,8 @@
 # Downloads
 
 * [usnic_tools-1.0.0.0.tar.bz2](usnic_tools-1.0.0.0.tar.bz2)
-  * md5sum: f20ca760c4907fc301d0fcca24b8ce1c
-  * sha1sum: 155d15428ab7482eda88a8f4aad3078586d76db0
+  * md5sum: 41dc15518bcf9305f64d12f760e010fc
+  * sha1sum: 4454a822056b6e16545312399ec0b57812d82c59
 * [usnic_tools-1.0.0.0.tar.gz](usnic_tools-1.0.0.0.tar.gz)
-  * md5sum: ff4a4aa37ec7fea38db79d4d6e286c94
-  * sha1sum: 333c937159ba5c33583a918f7047838c18c8cb1a
+  * md5sum: 080e34962f8ed9cdf203a2507ee6e591
+  * sha1sum: 42bfc34977150c6046f2ce7501164201700846f6
